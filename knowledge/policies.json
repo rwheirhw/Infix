@@ -1,0 +1,54 @@
+{
+    "refund_policy": {
+        "title": "Refund Policy",
+        "description": "We offer a full refund within 30 days of purchase if you are not satisfied. After 30 days, we provide a prorated refund for the unused portion of your subscription. Refund requests can be submitted via email to support@servproj.com.",
+        "conditions": [
+            "Refund must be requested within 30 days for full refund",
+            "After 30 days, prorated refund based on remaining subscription period",
+            "Annual plans can be cancelled anytime; refund calculated monthly",
+            "Free trial cancellation has no charges"
+        ]
+    },
+    "terms_of_service": {
+        "title": "Terms of Service",
+        "description": "By using our service, you agree to our Terms of Service. You are responsible for the content you post through our platform. We reserve the right to suspend accounts that violate platform guidelines or engage in spam.",
+        "key_points": [
+            "Users must be 18 years or older",
+            "One account per person or organization",
+            "Content must comply with each platform's guidelines",
+            "We are not responsible for content posted by users",
+            "Account data is retained for 90 days after cancellation"
+        ]
+    },
+    "privacy_policy": {
+        "title": "Privacy Policy",
+        "description": "We take your privacy seriously. We collect only the data necessary to provide our services. Your social media credentials are encrypted and stored securely. We never sell your data to third parties.",
+        "data_collected": [
+            "Account information (name, email)",
+            "Connected social media account metadata",
+            "Usage analytics (features used, login frequency)",
+            "Content you create within our platform"
+        ],
+        "data_not_collected": [
+            "Social media passwords (we use OAuth)",
+            "Private messages on social platforms",
+            "Personal browsing history"
+        ]
+    },
+    "sla": {
+        "title": "Service Level Agreement",
+        "uptime_guarantee": "99.9%",
+        "support_response_times": {
+            "Starter": "48 hours",
+            "Professional": "24 hours",
+            "Enterprise": "4 hours"
+        },
+        "maintenance_windows": "Scheduled maintenance occurs Sundays 2-4 AM UTC with advance notice"
+    },
+    "data_security": {
+        "title": "Data Security",
+        "encryption": "AES-256 at rest, TLS 1.3 in transit",
+        "compliance": ["GDPR", "CCPA", "SOC 2 Type II"],
+        "backup": "Daily automated backups with 30-day retention"
+    }
+}

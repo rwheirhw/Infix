@@ -1,0 +1,77 @@
+{
+    "plans": [
+        {
+            "name": "Starter",
+            "price_monthly": 29,
+            "price_yearly": 290,
+            "currency": "USD",
+            "features": [
+                "1 social media account",
+                "50 scheduled posts per month",
+                "Basic analytics dashboard",
+                "Email support",
+                "Content calendar"
+            ],
+            "limits": {
+                "team_members": 1,
+                "accounts": 1,
+                "posts_per_month": 50
+            }
+        },
+        {
+            "name": "Professional",
+            "price_monthly": 79,
+            "price_yearly": 790,
+            "currency": "USD",
+            "features": [
+                "5 social media accounts",
+                "Unlimited scheduled posts",
+                "Advanced analytics & reporting",
+                "Priority email & chat support",
+                "Content calendar with team collaboration",
+                "Hashtag suggestions",
+                "Best time to post recommendations",
+                "Competitor analysis"
+            ],
+            "limits": {
+                "team_members": 5,
+                "accounts": 5,
+                "posts_per_month": -1
+            },
+            "popular": true
+        },
+        {
+            "name": "Enterprise",
+            "price_monthly": 199,
+            "price_yearly": 1990,
+            "currency": "USD",
+            "features": [
+                "Unlimited social media accounts",
+                "Unlimited scheduled posts",
+                "White-label reports",
+                "Dedicated account manager",
+                "API access",
+                "Custom integrations",
+                "Advanced team roles & permissions",
+                "SSO authentication",
+                "Priority phone support",
+                "AI-powered content suggestions"
+            ],
+            "limits": {
+                "team_members": -1,
+                "accounts": -1,
+                "posts_per_month": -1
+            }
+        }
+    ],
+    "free_trial": {
+        "duration_days": 14,
+        "plan": "Professional",
+        "credit_card_required": false
+    },
+    "discounts": {
+        "annual_billing": "Save ~17% with yearly billing",
+        "nonprofit": "30% discount for registered nonprofits",
+        "startup": "50% off first 6 months for startups with fewer than 10 employees"
+    }
+}

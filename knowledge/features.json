@@ -1,0 +1,35 @@
+{
+    "core_features": {
+        "post_scheduling": {
+            "title": "Smart Post Scheduling",
+            "description": "Schedule posts across multiple platforms with our visual calendar. Supports drag-and-drop rescheduling, bulk upload via CSV, and auto-scheduling based on optimal engagement times.",
+            "platforms": ["YouTube", "Instagram", "TikTok", "Twitter/X", "Facebook", "LinkedIn", "Snapchat"]
+        },
+        "analytics": {
+            "title": "Analytics & Reporting",
+            "description": "Track engagement, follower growth, reach, and impressions across all connected accounts. Generate PDF and CSV reports. Compare performance across time periods and platforms.",
+            "metrics": ["Engagement rate", "Follower growth", "Reach", "Impressions", "Click-through rate", "Best performing content"]
+        },
+        "content_calendar": {
+            "title": "Visual Content Calendar",
+            "description": "Plan your content strategy with a visual calendar view. See all scheduled, published, and draft posts at a glance. Filter by platform, status, or team member."
+        },
+        "team_collaboration": {
+            "title": "Team Collaboration",
+            "description": "Invite team members, assign roles (Admin, Editor, Viewer), set approval workflows, and leave comments on draft posts. Available on Professional and Enterprise plans."
+        },
+        "ai_content": {
+            "title": "AI Content Assistant",
+            "description": "Generate post captions, hashtag suggestions, and content ideas powered by AI. Available on Enterprise plan. Supports 20+ languages."
+        }
+    },
+    "supported_platforms": {
+        "list": ["YouTube", "Instagram", "TikTok", "Twitter/X", "Facebook", "LinkedIn", "Snapchat"],
+        "coming_soon": ["Pinterest", "Threads"],
+        "note": "Each platform requires connecting your account via OAuth. We never store your platform passwords."
+    },
+    "integrations": {
+        "available": ["Canva", "Google Drive", "Dropbox", "Slack", "Zapier", "Google Analytics"],
+        "description": "Connect your favorite tools to streamline your workflow. Canva integration lets you design graphics directly within our platform."
+    }
+}
